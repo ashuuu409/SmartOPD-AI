@@ -1,0 +1,6 @@
+{
+  "name": "SmartOPD AI — Aarogya Hospital",
+  "description": "AI-enabled OPD management assistant, live queue board, and 7-KPI analytics dashboard for Aarogya Multispeciality Hospital using synthetic data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
